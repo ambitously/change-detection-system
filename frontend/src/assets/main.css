@@ -1,0 +1,110 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Microsoft YaHei', 'PingFang SC', -apple-system, sans-serif;
+  background: #0f0f1a;
+  color: #f8fafc;
+}
+
+/* Element Plus 深色主题覆盖 */
+.el-card {
+  background: #1a1a2e !important;
+  border: 1px solid #2d2d44 !important;
+  border-radius: 12px !important;
+  color: #f8fafc !important;
+}
+
+.el-card__header {
+  border-bottom: 1px solid #2d2d44 !important;
+  color: #6366f1 !important;
+  font-weight: 600;
+}
+
+.el-input__wrapper {
+  background: #16161f !important;
+  border: 1px solid #2d2d44 !important;
+  box-shadow: none !important;
+}
+
+.el-input__inner {
+  color: #f8fafc !important;
+}
+
+.el-select__wrapper {
+  background: #16161f !important;
+  border: 1px solid #2d2d44 !important;
+}
+
+.el-form-item__label {
+  color: #94a3b8 !important;
+}
+
+.el-button--primary {
+  background: linear-gradient(135deg, #6366f1, #8b5cf6) !important;
+  border: none !important;
+}
+
+.el-button--primary:hover {
+  background: linear-gradient(135deg, #5254e0, #7a4de5) !important;
+}
+
+.el-button--success {
+  background: linear-gradient(135deg, #10b981, #06b6d4) !important;
+  border: none !important;
+}
+
+.el-progress__text {
+  color: #f8fafc !important;
+}
+
+.el-table {
+  background: #16161f !important;
+  color: #f8fafc !important;
+}
+
+.el-table tr {
+  background: #16161f !important;
+}
+
+.el-table th.el-table__cell {
+  background: #1a1a2e !important;
+  color: #6366f1 !important;
+  border-bottom: 2px solid #6366f1 !important;
+}
+
+.el-table td.el-table__cell {
+  border-bottom: 1px solid #2d2d44 !important;
+}
+
+.el-table--enable-row-hover .el-table__body tr:hover > td {
+  background: #252538 !important;
+}
+
+.el-tabs__item {
+  color: #94a3b8 !important;
+}
+
+.el-tabs__item.is-active {
+  color: #6366f1 !important;
+}
+
+.el-tabs__active-bar {
+  background: #6366f1 !important;
+}
+
+.el-message-box {
+  background: #1a1a2e !important;
+  border: 1px solid #2d2d44 !important;
+}
+
+.el-message-box__title {
+  color: #f8fafc !important;
+}
+
+.el-message-box__content {
+  color: #94a3b8 !important;
+}

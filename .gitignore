@@ -1,0 +1,8 @@
+backend/__pycache__/
+frontend/node_modules/
+frontend/dist/
+遥感图像变化检测软件1.0-登记申请表.doc
+遥感图像变化检测软件1.0-使用说明书(1).docx
+遥感图像变化检测软件1.0-源程序-Python.docx
+backend/uvicorn_stdout.log
+backend/uvicorn_stderr.log
